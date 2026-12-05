@@ -1,7 +1,5 @@
 # tiny-checkers-bot
 
-Deterministic bitboard checkers engine in under 4,096 bytes of Python 3.13 stdlib.
-
 ## Run it
 
 ```sh
